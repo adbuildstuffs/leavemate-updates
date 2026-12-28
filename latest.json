@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0-beta04",
-  "releaseNotes": "Added a version indicator to the dashboard. Minor UI improvement.",
-  "downloadUrl": "https://github.com/adbuildstuffs/leavemate-updates/releases/download/v4/LeaveMate.apk"
+  "versionCode": 5,
+  "versionName": "1.0-beta05",
+  "releaseNotes": "Improved automatic update checking using a JSON manifest. Added dashboard version indicator.",
+  "downloadUrl": "https://github.com/adbuildstuffs/leavemate-updates/releases/download/v5/LeaveMate.apk"
 }
