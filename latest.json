@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0-beta05",
-  "releaseNotes": "Improved automatic update checking using a JSON manifest. Added dashboard version indicator.",
-  "downloadUrl": "https://github.com/adbuildstuffs/leavemate-updates/releases/download/v5/LeaveMate.apk"
+  "versionCode": 6,
+  "versionName": "1.0-beta06",
+  "releaseNotes": "Added a notification indicator on the History tab for new leave credits. Notifications cover monthly VL and SL accruals and annual leave allocations. The indicator persists after restarting the app and clears when History is opened. Includes UI and usability improvements.",
+  "downloadUrl": "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/releases/download/v6/LeaveMate.apk"
 }
