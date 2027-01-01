@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0-beta06",
-  "releaseNotes": "Added a notification indicator on the History tab for new leave credits. Covers monthly VL and SL accruals and annual leave allocations. The indicator persists after restarting the app and clears when History is opened. Includes UI and usability improvements.",
-  "downloadUrl": "https://github.com/adbuildstuffs/leavemate-updates/releases/download/v6/LeaveMate.apk"
+  "versionCode": 7,
+  "versionName": "1.0-beta07",
+  "releaseNotes": "Added usage analytics to help improve LeaveMate. The app now collects usage statistics. Leave balances and transaction details are not included.",
+  "downloadUrl": "https://github.com/adbuildstuffs/leavemate-updates/releases/download/v7/LeaveMate.apk"
 }
